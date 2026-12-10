@@ -1,32 +1,45 @@
-# [Nom du prototype]
+# [NN] — [Short title]
 
-> Prototype réalisé par l'EDIH Corsica.ai — Phase [1 | 2]
+| | |
+|---|---|
+| **Original prototype** | [Prototype, beneficiary type — name only with consent] |
+| **Sector** | [Sector] |
+| **Provider** | [Aflokkat-MIRA, PRAGMA SAS, QAS…] |
+| **Period** | [YYYY-MM – YYYY-MM] |
+| **Licence** | [EUPL-1.2](LICENSE) |
 
-## Description
-[Deux ou trois phrases : le besoin du bénéficiaire, ce que fait le prototype, la technologie utilisée (IA, vision, robotique…).]
+## Problem
+[The beneficiary's need, without identifying data.]
 
-## Contexte EDIH
-- **Phase** : [1 | 2]
-- **Work package / tâche** : [ex. WP4 – T4.x]
-- **Type de bénéficiaire** : [PME | start-up | collectivité | association] *(nom seulement si le bénéficiaire l'autorise)*
-- **Réalisé par** : [Aflokkat-MIRA | ESTIA | SITEC | prestataire]
-- **Date de livraison** : [JJ/MM/AAAA]
+## Demonstration data
+[Synthetic origin, structure. Datasheet: see `docs/datasheet.md` ("Datasheets for Datasets" template).]
 
-## Installation
+## Method and architecture
+[Processing steps, with a diagram.]
+
+## Results obtained on the real prototype
+[Measured values reported in D3.4 — kept separate from results on synthetic data.]
+
+## What is not in this repository
+- [Real data, recordings, transcripts]
+- [Beneficiary-specific rules, parameters, thresholds]
+- [Trained weights]
+
+## Installation and execution
 ```bash
-# commandes d'installation
+# prerequisites and commands — no API key or external service
 ```
 
-## Utilisation
-[Exemple minimal pour lancer le prototype.]
+## Model card
+[For examples that include a trained model ("Model Cards" template): `docs/model-card.md`.]
 
-## Données
-Aucune donnée réelle du bénéficiaire n'est publiée dans ce dépôt. [Décrire les données d'exemple fournies, le cas échéant.]
+## Lessons and possible follow-ups
+[Limitations and avenues for reuse.]
 
-## Licence
-Distribué sous licence [EUPL-1.2](LICENSE).
+## Funding
+This project has received funding from the European Union's Digital Europe Programme under grant agreement No. 101083367. It is also co-financed by the European Union through the European Regional Development Fund (ERDF) and the Collectivité de Corse.
 
-## Financement
-Projet cofinancé par l'Union européenne (programme Digital Europe) et par le FEDER, via la Collectivité de Corse. [Phase 2 : convention n°101330245.]
+*Funded by the European Union. Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union. Neither the European Union nor the granting authority can be held responsible for them.*
 
-*Les points de vue et avis exprimés n'engagent que leurs auteurs et ne reflètent pas nécessairement ceux de l'Union européenne. Ni l'Union européenne ni l'autorité chargée de l'octroi ne peuvent en être tenues pour responsables.*
+## Cite this repository
+See [`CITATION.cff`](CITATION.cff) — Zenodo DOI: [to be added at version 1.0].
