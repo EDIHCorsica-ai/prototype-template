@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you reuse this code, please cite it as below."
+title: "EDIH Corsica.ai — [NN] [Short title]"
+authors:
+  - name: "EDIH Corsica.ai"
+  - name: "[Provider]"
+license: EUPL-1.2
+repository-code: "https://github.com/EDIHCorsica-ai/[repository-name]"
+version: "1.0.0"
+date-released: "YYYY-MM-DD"
+# doi: 10.5281/zenodo.XXXXXXX
